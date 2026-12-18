@@ -39,3 +39,7 @@ data/storage/*
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Claude Code local permissions and machine-specific paths
+.claude/settings.local.json
+.claude/*.local.*
